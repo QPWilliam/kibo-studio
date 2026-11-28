@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KIBO Studio — Web Multilingüe, Menús QR y Producción IA (ES / EN / JP)</title>
+  <meta name="description" content="Sitios web modernos, menús QR en 3 idiomas y producción audiovisual con IA para restaurantes, negocios locales y creadores en Japón y el mundo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="KIBO Studio Home">
+        <span class="brand-mark" aria-hidden="true">希</span>
+        <span class="brand-name">KIBO <span>Studio</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#services" data-i18n="nav.services">Servicios</a>
+        <a href="#demo-menu" data-i18n="nav.demoMenu">Demo Menú QR</a>
+        <a href="#demo-video" data-i18n="nav.demoVideo">Demo Video IA</a>
+        <a href="#pricing" data-i18n="nav.pricing">Paquetes</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" id="openContactTop" data-i18n="nav.cta">Pedir muestra gratis</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">ESPAÑOL · ENGLISH · 日本語 — TOKIO &amp; GLOBAL</p>
+          <h1 data-i18n="hero.title">Tu negocio listo para clientes locales y turistas en 48 horas.</h1>
+          <p class="hero-lead" data-i18n="hero.lead">
+            Diseñamos páginas web modernas, menús QR interactivos en 3 idiomas y contenido audiovisual optimizado con IA para que vendas más sin barreras de idioma.
+          </p>
+          <div class="hero-cta">
+            <button type="button" class="btn btn-primary" id="openContactHero" data-i18n="hero.primaryCta">Solicitar muestra gratuita</button>
+            <a href="#demo-menu" class="btn btn-secondary" data-i18n="hero.secondaryCta">Probar demos en vivo</a>
+          </div>
+          <dl class="hero-metrics">
+            <div>
+              <dt>ES / EN / JP</dt>
+              <dd data-i18n="hero.metric1">Traducción natural revisada</dd>
+            </div>
+            <div>
+              <dt>48h</dt>
+              <dd data-i18n="hero.metric2">Entrega rápida llave en mano</dd>
+            </div>
+            <div>
+              <dt>100%</dt>
+              <dd data-i18n="hero.metric3">Optimizado para celular y QR</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-card" aria-label="Live capability preview">
+          <div class="hero-card-header">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="mono-label" data-i18n="hero.cardBadge">MUESTRA EN VIVO · 3 IDIOMAS</span>
+          </div>
+          <div class="hero-card-body">
+            <p class="hero-card-quote" data-i18n="hero.cardQuote">
+              "Antes de pagar un centavo, construimos una vista previa real de tu negocio para que la pruebes en tu propio celular."
+            </p>
+            <ul class="check-list">
+              <li data-i18n="hero.check1">Menú QR instantáneo sin apps que descargar</li>
+              <li data-i18n="hero.check2">Botón directo a WhatsApp, LINE o Google Maps</li>
+              <li data-i18n="hero.check3">Fotos mejoradas y subtítulos 4K en ES / EN / JP</li>
+            </ul>
+          </div>
+          <div class="hero-card-footer">
+            <span class="mono-label">KIBO STUDIO // PRODUCTION</span>
+            <a href="#pricing" class="text-link" data-i18n="hero.cardLink">Ver paquetes &rarr;</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="services.eyebrow">QUÉ HACEMOS</p>
+          <h2 data-i18n="services.title">Tres servicios diseñados para convertir visitas en ventas</h2>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <span class="card-num">01</span>
+            <h3 data-i18n="services.s1Title">Webs y Menús QR Multilingües</h3>
+            <p data-i18n="services.s1Desc">Páginas ultrarrápidas y menús digitales con cambio instantáneo entre español, inglés y japonés, alérgenos claros y reservas por LINE o WhatsApp.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-num">02</span>
+            <h3 data-i18n="services.s2Title">Fotografía Comercial y Visuales IA</h3>
+            <p data-i18n="services.s2Desc">Mejoramos las fotos de tus platos, productos o local y creamos piezas visuales profesionales para tu web, Google Maps y redes sociales.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-num">03</span>
+            <h3 data-i18n="services.s3Title">Subtitulado y Localización de Video</h3>
+            <p data-i18n="services.s3Desc">Adaptamos tus Reels, TikToks y videos de YouTube a 3 idiomas con subtítulos limpios en 4K y textos pensados para cada cultura.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Demo 1: QR Menu -->
+    <section id="demo-menu" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="demoMenu.eyebrow">DEMO INTERACTIVA 01 — RESTAURANTES Y CAFÉS</p>
+          <h2 data-i18n="demoMenu.title">Menú QR Multilingüe en Acción</h2>
+          <p class="section-sub" data-i18n="demoMenu.sub">Cambia el idioma arriba (ES / EN / 日本語), filtra categorías y arma un pedido de prueba como lo haría un cliente escaneando el QR en su mesa.</p>
+        </div>
+
+        <div class="demo-shell">
+          <div class="demo-menu-header">
+            <div>
+              <span class="mono-label">SHIBUYA · TOKYO · TABLE #04</span>
+              <h3 class="demo-brand">SAKURA RAMEN &amp; IZAKAYA</h3>
+            </div>
+            <div class="demo-filters" role="tablist" aria-label="Menu categories">
+              <button type="button" class="filter-btn is-active" data-cat="all" data-i18n="demoMenu.catAll">Todos</button>
+              <button type="button" class="filter-btn" data-cat="ramen" data-i18n="demoMenu.catRamen">Ramen</button>
+              <button type="button" class="filter-btn" data-cat="sides" data-i18n="demoMenu.catSides">Entradas</button>
+              <button type="button" class="filter-btn" data-cat="drinks" data-i18n="demoMenu.catDrinks">Bebidas</button>
+            </div>
+          </div>
+
+          <div class="menu-grid" id="menuGrid"></div>
+
+          <div class="order-bar" id="orderBar" aria-live="polite">
+            <div>
+              <span class="mono-label" data-i18n="demoMenu.orderLabel">PEDIDO DE MUESTRA EN MESA</span>
+              <p class="order-summary" id="orderSummary"></p>
+            </div>
+            <div class="order-actions">
+              <span class="order-total" id="orderTotal">¥0</span>
+              <button type="button" class="btn btn-secondary btn-sm" id="clearOrder" data-i18n="demoMenu.clear">Limpiar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Demo 2: AI Video Localization -->
+    <section id="demo-video" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="demoVideo.eyebrow">DEMO INTERACTIVA 02 — CREADORES Y MARCAS</p>
+          <h2 data-i18n="demoVideo.title">Localización de Video y Subtítulos 4K</h2>
+          <p class="section-sub" data-i18n="demoVideo.sub">Un solo video grabado en un idioma se convierte en contenido listo para atraer audiencia en Latinoamérica, EE. UU. y Japón.</p>
+        </div>
+
+        <div class="video-demo-grid">
+          <div class="video-mockup">
+            <div class="video-frame">
+              <div class="video-top-meta">
+                <span class="badge-live">4K · 60FPS · MLX LOCAL</span>
+                <span class="mono-label">00:08 / 00:15</span>
+              </div>
+              <div class="video-scene-text">
+                <p class="scene-kicker">TOKYO MATCHA BAR — REEL PROMO</p>
+                <p class="subtitle-box" id="videoSubtitle"></p>
+              </div>
+            </div>
+            <div class="video-lang-tabs" role="group" aria-label="Preview subtitle language">
+              <button type="button" class="vlang-btn is-active" data-vlang="es">Subtítulos ES</button>
+              <button type="button" class="vlang-btn" data-vlang="en">Subtitles EN</button>
+              <button type="button" class="vlang-btn" data-vlang="ja">日本語字幕</button>
+            </div>
+          </div>
+
+          <div class="video-details">
+            <span class="mono-label" data-i18n="demoVideo.deliverableLabel">ENTREGABLES INCLUIDOS</span>
+            <h3 id="videoCaptionTitle"></h3>
+            <p class="caption-preview" id="videoCaptionBody"></p>
+            <p class="hashtag-preview" id="videoHashtags"></p>
+            <ul class="check-list">
+              <li data-i18n="demoVideo.feat1">Archivos .SRT listos para YouTube, Instagram y TikTok</li>
+              <li data-i18n="demoVideo.feat2">Versión exportada con subtítulos quemados legibles en móvil</li>
+              <li data-i18n="demoVideo.feat3">Revisión humana natural en los 3 idiomas (sin errores robóticos)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="pricing.eyebrow">PAQUETES TRANSPARENTES</p>
+          <h2 data-i18n="pricing.title">Empieza con una muestra gratis, paga solo si te encanta</h2>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <p class="price-tier" data-i18n="pricing.t1Name">Menú QR o Landing Express</p>
+            <p class="price-amount">$190 <span>USD · ¥29,000</span></p>
+            <p class="price-desc" data-i18n="pricing.t1Desc">Ideal para restaurantes, cafeterías, barberías y negocios locales que necesitan presencia profesional rápida.</p>
+            <ul class="check-list">
+              <li data-i18n="pricing.t1f1">Web o Menú QR en 2 o 3 idiomas</li>
+              <li data-i18n="pricing.t1f2">Código QR listo para imprimir</li>
+              <li data-i18n="pricing.t1f3">Botón directo a WhatsApp / LINE / Maps</li>
+              <li data-i18n="pricing.t1f4">Entrega en 48 horas</li>
+            </ul>
+            <button type="button" class="btn btn-secondary price-cta" data-plan="Starter" data-i18n="pricing.cta">Pedir muestra gratis</button>
+          </article>
+
+          <article class="price-card is-featured">
+            <span class="featured-tag" data-i18n="pricing.popular">MÁS POPULAR</span>
+            <p class="price-tier" data-i18n="pricing.t2Name">Paquete Negocio Completo</p>
+            <p class="price-amount">$390 <span>USD · ¥59,000</span></p>
+            <p class="price-desc" data-i18n="pricing.t2Desc">Web multilingüe + renovación visual con IA + videos cortos para atraer clientes desde el día uno.</p>
+            <ul class="check-list">
+              <li data-i18n="pricing.t2f1">Sitio web completo + Menú/Catálogo ES/EN/JP</li>
+              <li data-i18n="pricing.t2f2">10 fotos comerciales mejoradas o generadas con IA</li>
+              <li data-i18n="pricing.t2f3">3 Reels/TikToks subtitulados en 3 idiomas</li>
+              <li data-i18n="pricing.t2f4">Publicación y dominio configurado</li>
+            </ul>
+            <button type="button" class="btn btn-primary price-cta" data-plan="Growth" data-i18n="pricing.cta">Pedir muestra gratis</button>
+          </article>
+
+          <article class="price-card">
+            <p class="price-tier" data-i18n="pricing.t3Name">Localización Mensual Creadores</p>
+            <p class="price-amount">$450 <span>/ mes · ¥68,000</span></p>
+            <p class="price-desc" data-i18n="pricing.t3Desc">Para YouTubers, marcas y tiendas online que quieren crecer simultáneamente en ES, EN y JP.</p>
+            <ul class="check-list">
+              <li data-i18n="pricing.t3f1">Hasta 12 Shorts/Reels o 4 videos largos al mes</li>
+              <li data-i18n="pricing.t3f2">Subtítulos .SRT + videos listos en 3 idiomas</li>
+              <li data-i18n="pricing.t3f3">Títulos y descripciones SEO adaptados</li>
+              <li data-i18n="pricing.t3f4">Entrega semanal garantizada</li>
+            </ul>
+            <button type="button" class="btn btn-secondary price-cta" data-plan="Creator" data-i18n="pricing.cta">Pedir muestra gratis</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>KIBO Studio</strong> — <span data-i18n="footer.copy">Webs multilingües, menús QR y producción IA (ES · EN · JP).</span></p>
+      <p class="mono-label">TOKYO · REMOTE WORLDWIDE</p>
+    </div>
+  </footer>
+
+  <!-- Light-dismiss native modal dialog -->
+  <dialog id="contactDialog" class="contact-dialog" closedby="any" aria-labelledby="dialogTitle">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <div>
+          <p class="eyebrow" data-i18n="modal.eyebrow">SIN COMPROMISO</p>
+          <h2 id="dialogTitle" data-i18n="modal.title">Solicita tu muestra gratuita en 48h</h2>
+        </div>
+        <button type="button" class="icon-close" id="closeDialogBtn" aria-label="Close">&times;</button>
+      </div>
+
+      <form id="contactForm" class="contact-form">
+        <label>
+          <span data-i18n="modal.bizLabel">Nombre de tu negocio o canal</span>
+          <input type="text" name="business" required placeholder="Ej. Sakura Ramen / Mi Clínica">
+        </label>
+        <label>
+          <span data-i18n="modal.serviceLabel">¿Qué te interesa?</span>
+          <select name="service" id="serviceSelect">
+            <option value="Starter" data-i18n="pricing.t1Name">Menú QR o Landing Express</option>
+            <option value="Growth" selected data-i18n="pricing.t2Name">Paquete Negocio Completo</option>
+            <option value="Creator" data-i18n="pricing.t3Name">Localización Mensual Creadores</option>
+          </select>
+        </label>
+        <label>
+          <span data-i18n="modal.contactLabel">Tu WhatsApp, LINE, Instagram o Email</span>
+          <input type="text" name="contact" required placeholder="@tunegocio / email@ejemplo.com">
+        </label>
+        <div class="dialog-actions">
+          <button type="button" class="btn btn-secondary" id="cancelDialogBtn" data-i18n="modal.cancel">Cancelar</button>
+          <button type="submit" class="btn btn-primary" data-i18n="modal.submit">Generar mensaje de contacto</button>
+        </div>
+      </form>
+
+      <div id="formFeedback" class="form-feedback" hidden>
+        <p data-i18n="modal.success">¡Listo! Copia este mensaje o envíalo directamente por WhatsApp / LINE / Email:</p>
+        <pre id="generatedMessage"></pre>
+        <button type="button" class="btn btn-primary btn-sm" id="copyMsgBtn" data-i18n="modal.copy">Copiar mensaje</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
