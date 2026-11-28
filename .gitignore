@@ -1,6 +1,7 @@
-# Local Python AI virtualenvs & caches
+# Local Python AI virtualenvs, caches & heavy tools
 ai-studio/.venv/
 ai-studio/__pycache__/
 ai-studio/output/
+ai-studio/tools/
 *.pyc
 .DS_Store

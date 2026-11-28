@@ -77,7 +77,8 @@ const I18N = {
     "modal.submit": "Generar mensaje de contacto",
     "modal.success": "¡Listo! Copia este mensaje o envíalo directamente por WhatsApp / LINE / Email:",
     "modal.copy": "Copiar mensaje",
-    "modal.copied": "¡Copiado!"
+    "modal.copied": "¡Copiado!",
+    "modal.sendEmail": "Enviar por Email"
   },
   en: {
     "nav.services": "Services",
@@ -157,7 +158,8 @@ const I18N = {
     "modal.submit": "Generate contact message",
     "modal.success": "Ready! Copy this message and send it via WhatsApp, LINE, or Email:",
     "modal.copy": "Copy message",
-    "modal.copied": "Copied!"
+    "modal.copied": "Copied!",
+    "modal.sendEmail": "Send via Email"
   },
   ja: {
     "nav.services": "サービス",
@@ -237,7 +239,8 @@ const I18N = {
     "modal.submit": "お問い合わせ文を作成する",
     "modal.success": "作成完了！以下のメッセージをコピーしてLINE・メール等でお送りください：",
     "modal.copy": "コピーする",
-    "modal.copied": "コピーしました！"
+    "modal.copied": "コピーしました！",
+    "modal.sendEmail": "メールで送信"
   }
 };
 
@@ -484,7 +487,14 @@ form.addEventListener("submit", (e) => {
     ja: `KIBO Studio様、はじめまして。「${business}」の担当です。「${service}」プランの無料サンプルを希望します。連絡先：${contact}`
   };
 
-  generatedMessage.textContent = templates[currentLang] || templates.es;
+  const msg = templates[currentLang] || templates.es;
+  generatedMessage.textContent = msg;
+  const emailBtn = document.getElementById("emailMsgBtn");
+  if (emailBtn) {
+    const subject = encodeURIComponent(`KIBO Studio Free Preview — ${business}`);
+    const body = encodeURIComponent(msg);
+    emailBtn.href = `mailto:kibo.studio.dev@gmail.com?subject=${subject}&body=${body}`;
+  }
   feedback.hidden = false;
 });
 

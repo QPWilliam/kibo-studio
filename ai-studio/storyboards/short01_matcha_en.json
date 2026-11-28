@@ -1,0 +1,29 @@
+{
+  "title": "Why Tokyo Matcha Tastes 10x Better",
+  "neural_voice": "en-US-AndrewMultilingualNeural",
+  "neural_rate": "+8%",
+  "enable_voice": true,
+  "scenes": [
+    {
+      "image": "../output/images/matcha_01.png",
+      "badge": "TOKYO SECRETS",
+      "headline": "Why Tokyo Matcha Tastes 10x Better",
+      "narration": "Why does matcha in Tokyo taste ten times better? Secret one is the color: first-harvest ceremonial Uji matcha is vivid emerald green, never dull yellow.",
+      "duration": 6.5
+    },
+    {
+      "image": "../output/images/matcha_02.png",
+      "badge": "THE JAPANESE METHOD",
+      "headline": "Never Use Boiling Water",
+      "narration": "Secret two is temperature. Boiling water scorches the leaves and turns them bitter. In Japan, it is always whisked at eighty degrees with a bamboo chasen.",
+      "duration": 6.5
+    },
+    {
+      "image": "../output/images/matcha_03.png",
+      "badge": "MAKE IT AT HOME",
+      "headline": "Authentic Matcha at Home",
+      "narration": "That is how you get rich, velvety foam with zero bitterness. I linked the authentic ceremonial matcha and bamboo whisk kit in the pinned comment. Follow for more Tokyo finds.",
+      "duration": 7.0
+    }
+  ]
+}

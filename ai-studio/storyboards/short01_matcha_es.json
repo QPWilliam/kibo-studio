@@ -1,0 +1,29 @@
+{
+  "title": "Por qué el matcha en Tokio sabe 10x mejor",
+  "neural_voice": "es-MX-JorgeNeural",
+  "neural_rate": "+10%",
+  "enable_voice": true,
+  "scenes": [
+    {
+      "image": "../output/images/matcha_01.png",
+      "badge": "SECRETOS DE TOKIO",
+      "headline": "¿Por qué el matcha en Tokio sabe 10x mejor?",
+      "narration": "¿Por qué el matcha en Tokio sabe diez veces mejor? El primer secreto es el color: el ceremonial de Uji es verde esmeralda intenso, nunca amarillento.",
+      "duration": 6.5
+    },
+    {
+      "image": "../output/images/matcha_02.png",
+      "badge": "EL TRUCO JAPONÉS",
+      "headline": "Nunca uses agua hirviendo",
+      "narration": "El segundo secreto es la temperatura. Si usas agua hirviendo, quemas el té y queda amargo. En Japón se bate a ochenta grados con batidor de bambú.",
+      "duration": 6.5
+    },
+    {
+      "image": "../output/images/matcha_03.png",
+      "badge": "PRUÉBALO EN CASA",
+      "headline": "Matcha auténtico en tu cocina",
+      "narration": "Así logras espuma cremosa y dulce sin azúcar. Te dejé el matcha japonés y el kit de bambú en el comentario fijado. Sígueme para más secretos de Japón.",
+      "duration": 7.0
+    }
+  ]
+}
